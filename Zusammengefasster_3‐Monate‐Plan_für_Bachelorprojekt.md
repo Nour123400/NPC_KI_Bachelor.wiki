@@ -106,11 +106,3 @@
 - Einreichen der Thesis.
 
 ---
-
-✅ Falls du möchtest, mache ich gerne:
-
-- Ein ausgefülltes **Versuchsdesign für den technischen Vergleich**.
-- einige **Diagrammvorlagen für Ergebnisse** (z.B. Loss-Kurven, Perplexität, Laufzeitvergleich).
-- Ein Beispiel für **Gliederung und Einleitung der Thesis**.
-
-➡ Schreib gerne kurz, womit ich anfangen soll (Versuchsdesign, Gliederung, Textvorlagen?).  
